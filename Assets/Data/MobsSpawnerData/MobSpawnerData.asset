@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79e91467ed64fa344909ce995b8310e8, type: 3}
+  m_Name: MobSpawnerData
+  m_EditorClassIdentifier: Assembly-CSharp::MobSpawnerData
+  spawnerName: Mob Spawner
+  maxHealth: 100
+  spawnInterval: 3
+  maxActiveFromThisSpawner: 20
+  spawnRadius: 1.5
+  waveEntries:
+  - prefab: {fileID: 58858994571914170, guid: 792cf15a3bb13b6418e22abb3ddaf22b, type: 3}
+    weight: 1
+    preWarmCount: 30
+  minDropAmount: 2
+  maxDropAmount: 5
+  dropTable:
+  - itemId: Scrap
+    chance: 1

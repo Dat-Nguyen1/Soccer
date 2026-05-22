@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 123659095d3678a4baffa2d632bc2375, type: 3}
+  m_Name: Riffle Turret MK2
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeRecipe
+  inputA: {fileID: 11400000, guid: f848e2241da4581469518c16b58d7572, type: 2}
+  inputB: {fileID: 11400000, guid: f848e2241da4581469518c16b58d7572, type: 2}
+  output: {fileID: 11400000, guid: ca49e1a5baa3a374396cbd04210b0113, type: 2}
