@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16baaeb4f2d516e499b84de97c9f5d86, type: 3}
+  m_Name: FootStepSoundEffect
+  m_EditorClassIdentifier: Assembly-CSharp::SoundDefinition
+  clips:
+  - {fileID: 8300000, guid: 1fecea306f7e06b40b57a6bd65d2487f, type: 3}
+  - {fileID: 8300000, guid: e1d5238033da68244bed777415b3ad74, type: 3}
+  - {fileID: 8300000, guid: dd1d4381521cd6a48bbbe5d32412b7f9, type: 3}
+  - {fileID: 8300000, guid: 74a28eeada6e48d42988f20b6f95b0ba, type: 3}
+  - {fileID: 8300000, guid: e1883c5f274def548b32b56e5603c011, type: 3}
+  - {fileID: 8300000, guid: f94179aeba461bf4eb30e985238407d3, type: 3}
+  - {fileID: 8300000, guid: 37a450d4dd2fe3f4fb870aa93452933c, type: 3}
+  volume: 1
+  pitchMin: 0.9
+  pitchMax: 1.1
+  spatialBlend: 0
+  dopplerLevel: 0
+  minDistance: 1
+  maxDistance: 30
+  poolSize: 4
+  maxSize: 12
